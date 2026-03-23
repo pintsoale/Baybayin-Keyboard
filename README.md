@@ -1,4 +1,4 @@
-Baybayin
+Baybayin Keyboard for Keyman
 =====================
 
 Copyright CC0 1.0, by Caleb Tan
