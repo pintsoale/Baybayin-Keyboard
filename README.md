@@ -1,7 +1,7 @@
 Baybayin Keyboard for Keyman
 =====================
 
-Copyright CC0 1.0, by Caleb Tan
+CC0 1.0 Public Domain
 
 Baybayin script keyboard for Tagalog, derived from Ilham Nurwansah's [original Baybayin Keyboard](https://github.com/keymanapp/keyboards/tree/master/release/b/baybayin) (v.1.2.1) for [Keyman](https://keyman.com/). A visual keyboard layout is included.
 
