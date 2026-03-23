@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<KeymanDeveloperProjectUser>
+  <ViewState>
+    <tab>1</tab>
+    <showhelp>1</showhelp>
+    <path>C:\Users\caleb\Documents\Keyman Developer\Projects\mod_baybayin\mod_baybayin.kpj</path>
+    <file ID="id_4f31703123647544259cfb49f3096eca" Expanded="1"/>
+  </ViewState>
+  <FileStates>
+    <FileState>
+      <ID>id_53e892b8b41cc4caece1cfd5ef21d6e7</ID>
+      <FullPath>C:\Users\caleb\Documents\Keyman Developer\Projects\mod_baybayin\LICENSE.md</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_0adc9c50787ca28cf88f536abad4899c</ID>
+      <FullPath>C:\Users\caleb\Documents\Keyman Developer\Projects\mod_baybayin\mod_baybayin.kpj</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_80506814ebf090f423f2547e1398209e</ID>
+      <FullPath>C:\Users\caleb\Documents\Keyman Developer\Projects\mod_baybayin\mod_baybayin.kpj.user</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_0730bb7c2e8f9ea2438b52e419dd86c9</ID>
+      <FullPath>C:\Users\caleb\Documents\Keyman Developer\Projects\mod_baybayin\README.md</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_9cbc41048d2a6f6a477c7e6005c2fc1e</ID>
+      <FullPath>C:\Users\caleb\Documents\Keyman Developer\Projects\mod_baybayin\source\mod_baybayin.bmp</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_58f06a6f05572f5c8af1adf210e8dd08</ID>
+      <FullPath>C:\Users\caleb\Documents\Keyman Developer\Projects\mod_baybayin\source\mod_baybayin.ico</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_cebf191bffe66eafe304ed4188b92222</ID>
+      <FullPath>C:\Users\caleb\Documents\Keyman Developer\Projects\mod_baybayin\source\mod_baybayin.kmn</FullPath>
+      <IDEState>
+        <LayoutDisplay102Key>0</LayoutDisplay102Key>
+        <DebugDefaultFont>1</DebugDefaultFont>
+        <DebugFont>Noto Sans Tagalog|9|   |0</DebugFont>
+        <DisplayMapFont>Consolas|-9|   |0</DisplayMapFont>
+        <CodeFont>Noto Sans Tagalog|9|   |0</CodeFont>
+        <CharFont>Noto Sans Tagalog|9|   |0</CharFont>
+      </IDEState>
+      <Debug>False</Debug>
+    </FileState>
+    <FileState>
+      <ID>id_36c7e36357bd8831421a936a062faa81</ID>
+      <FullPath>C:\Users\caleb\Documents\Keyman Developer\Projects\mod_baybayin\source\mod_baybayin.kps</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_78e716226a75fe38b9b4e2f135f8fc9a</ID>
+      <FullPath>C:\Users\caleb\Documents\Keyman Developer\Projects\mod_baybayin\source\mod_baybayin.kvks</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_a665a5f1cd91466c3e773e11f1de5084</ID>
+      <FullPath>C:\Users\caleb\Documents\Keyman Developer\Projects\mod_baybayin\source\more_vowels_bby.ico</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_a7aa4a6b4e9d955511189e2a3bbaa218</ID>
+      <FullPath>C:\Users\caleb\Documents\Keyman Developer\Projects\mod_baybayin\source\more_vowels_bby.kvks</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_8da344c4cea6f467013357fe099006f5</ID>
+      <FullPath>C:\Users\caleb\Documents\Keyman Developer\Projects\mod_baybayin\source\readme.htm</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_b467590a6b7e091e633339a7a20fa23d</ID>
+      <FullPath>C:\Users\caleb\Documents\Keyman Developer\Projects\mod_baybayin\source\..\build\more_vowels_bby.kmx</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_85780f04cd62f3dda19b48a17d4addb5</ID>
+      <FullPath>C:\Users\caleb\Documents\Keyman Developer\Projects\mod_baybayin\source\more_vowels_bby.bmp</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_11c8a67087ae62c3834fb45dc49bbd4c</ID>
+      <FullPath>C:\Users\caleb\Documents\Keyman Developer\Projects\mod_baybayin\source\..\build\more_vowels_bby.js</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_50b658d60606e5c90d48381a0d16b154</ID>
+      <FullPath>C:\Users\caleb\Documents\Keyman Developer\Projects\mod_baybayin\source\..\build\more_vowels_bby.kvk</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_724e5b4c63f10bc0abf7077f7c3172fc</ID>
+      <FullPath>C:\Users\caleb\Documents\Keyman Developer\Projects\mod_baybayin\source\welcome\welcome.htm</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_2e9aef91b76a7a1cde56e14fc7a16eb1</ID>
+      <FullPath>C:\Users\caleb\Documents\Keyman Developer\Projects\mod_baybayin\source\welcome\kbd1.png</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_59dba0385751eddc1d9b5442d3c0283a</ID>
+      <FullPath>C:\Users\caleb\Documents\Keyman Developer\Projects\mod_baybayin\source\welcome\kbd2.png</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_f91295c82daedad12f2b1ba0bc468ac7</ID>
+      <FullPath>C:\Users\caleb\Documents\Keyman Developer\Projects\mod_baybayin\source\..\external\shared\fonts\noto\Tglg\NotoSansTagalog-Regular.ttf</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_c296b5df3dc126e219e0173fcbc1baec</ID>
+      <FullPath>C:\Users\caleb\Documents\Keyman Developer\Projects\mod_baybayin\source\..\LICENSE.md</FullPath>
+    </FileState>
+  </FileStates>
+  <MRU>
+    <File>
+      <ID>id_MRU0</ID>
+      <Filename>mod_baybayin.kmn</Filename>
+      <FileType>.kmn</FileType>
+      <FullPath>C:\Users\caleb\Documents\Keyman Developer\Projects\mod_baybayin\source\mod_baybayin.kmn</FullPath>
+    </File>
+  </MRU>
+</KeymanDeveloperProjectUser>
